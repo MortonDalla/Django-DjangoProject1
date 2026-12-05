@@ -1,0 +1,12 @@
+# Python virtual environments and caches
+venv/
+.venv/
+env/
+dala/
+Portal/Portal/Lib/
+Portal/Portal/Include/
+Portal/Portal/Scripts/
+pyvenv.cfg
+__pycache__/
+*.pyc
+.env
